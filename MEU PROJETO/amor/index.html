@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abra isso ❤️</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #111, #1f1f1f, #2c2c2c);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .card{
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            width: 380px;
+            box-shadow: 0px 0px 25px rgba(255,255,255,0.1);
+            animation: aparecer 2s ease;
+        }
+
+        h1{
+            color: white;
+            font-size: 38px;
+        }
+
+        p{
+            color: #d9d9d9;
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        button{
+            margin-top: 20px;
+            background: #ff4d88;
+            color: white;
+            border: none;
+            padding: 15px 28px;
+            border-radius: 15px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            transform: scale(1.08);
+            background: #ff1f68;
+        }
+
+        @keyframes aparecer{
+            from{
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .brilho{
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: white;
+            border-radius: 50%;
+            animation: flutuar 6s infinite linear;
+        }
+
+        @keyframes flutuar{
+            from{
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+
+            to{
+                transform: translateY(-100vh);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>✨ Ei você...</h1>
+
+        <p>
+            Tem uma mensagem especial esperando por você 💖
+        </p>
+
+        <button onclick="mensagem()">
+            Abrir 💌
+        </button>
+
+    </div>
+
+    <div class="brilho" style="left:10%; animation-delay:1s;"></div>
+    <div class="brilho" style="left:30%; animation-delay:3s;"></div>
+    <div class="brilho" style="left:50%; animation-delay:5s;"></div>
+    <div class="brilho" style="left:70%; animation-delay:2s;"></div>
+    <div class="brilho" style="left:90%; animation-delay:4s;"></div>
+
+    <script>
+        function mensagem(){
+            alert("Feliz aniversário meu gato ❤️ Você é muito especial pra mim ✨, te amo infinitamente... vou sempre esta aqui torcendo por voce nos dias bons e ruins. Sei que ainda temos muita historias para escrever juntos 20 vitou do meu !SOMENTE MEU!, tenho orgulho do homem que esta se tornando e ter o privilegio de estar presente... O amor da minha vida! pena que so descobrir isso aos 18 anos poderia ter desconfiado do belo menininho de 12 anos que me pdeiu em namoro... TE AMO MUITO.. um beijo da sua rapunzel✨❤️");
+        }
+    </script>
+
+</body>
+</html>
