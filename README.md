@@ -1,21 +1,17 @@
 # 👩‍💻 Olá! Eu sou Helena
 
-Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Braz Cubas**, apaixonada por tecnologia e pelo universo da programação. Estou construindo minha base em desenvolvimento e explorando diferentes linguagens e ferramentas.
+Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Braz Cubas**, em transição para a área de tecnologia com foco em **Análise de Dados e Business Intelligence**.
 
-## 🚀 Em aprendizado
-- HTML
-- JavaScript
-- C++
-- CSS
-- Java
-- MySQL
-- Python
+### 🎯 Objetivo
+Atuar como **estagiária em Análise de Dados / BI**, aplicando raciocínio analítico, manipulação de bancos de dados e criação de dashboards para apoiar decisões de negócio.
 
-## 🎯 Objetivo
-Aprofundar meus conhecimentos em desenvolvimento web e banco de dados, criando projetos que me desafiem e me preparem para o mercado de tecnologia.
+### 📊 Ferramentas e Tecnologias em Estudo
+* **Análise e Visualização:** Tableau Public (primeiros passos), Excel
+* **Banco de Dados:** SQL, MySQL
+* **Programação:** Python (análise e lógica), C++
+* **Desenvolvimento Web & Versionamento:** HTML, CSS, JavaScript, Git/GitHub
 
-## 📫 Onde me encontrar
-- [Linkedln](https://www.linkedin.com/in/helena-passos-23457b204/?skipRedirect=true)
+### 📫 Onde me encontrar
+* [LinkedIn](https://www.linkedin.com/in/helena-passos-23)
 
-> “Cada linha de código é um passo a mais rumo ao futuro que estou construindo.”
 
